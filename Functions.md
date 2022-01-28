@@ -1,0 +1,1 @@
+Detailed info about functions will go here soon.
