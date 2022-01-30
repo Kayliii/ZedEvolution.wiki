@@ -2,7 +2,7 @@
 
 | Mod | Compatible | Note |
 | :-- | :--------: | :--- |
-| A harder zombie mod  | :question: | May interfere with some functions of the this mod.
+| A harder zombie mod  | :question: | May interfere with some functions of this mod.
 | Customizable Zombies | :x: | This mod provides much of the same functionality.
 | Night Sprinters | :x: | Can be imitated using a cyclic [Evolution Function][1] with a period of 1 day.
 | Xeph Zombie Modifications [Official] | :x: | This mod provides much of the same functionality.
