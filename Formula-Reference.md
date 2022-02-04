@@ -18,6 +18,8 @@
 
 ## Functions
 
+When calling a function with a single argument, the parentheses may be omitted.
+
 | Name | Parameters | Default | Description |
 | -- | --: | -- | -- |
 | log | n<br>base | <br>`e` | Logarithm of `n` in the given base.
