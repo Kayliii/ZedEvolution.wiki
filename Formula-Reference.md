@@ -64,25 +64,89 @@
 
 ### Grouping
 
+By surrounding an expression in parentheses its contents are always evaluated first.
+
+```lua
+4 * (2 - 1) --> 4
+4 * 2 - 1 --> 7
+```
+
 ### Percent
+
+Divides by 100.
+
+```lua
+20% --> 0.2
+```
 
 ### Factorial
 
+Computes the factorial. The algorithm used is Nemes' approximation.
+
+```lua
+4! --> 24
+```
+
 ### Unary Minus
+
+Inverts the sign.
+
+```lua
+-(4) --> -4
+-(-4) --> 4
+```
 
 ### Unary Plus
 
+Does nothing, but is provided as a complement to the unary minus.
+
 ### Exponentiation
+
+Computes the exponent.
+
+```lua
+4^2 --> 16
+```
 
 ### Multiplication
 
+Multiplies its operands.
+
+```lua
+6 * 3 --> 18
+```
+
 ### Division
+
+Divides its operands.
+
+```lua
+6 / 3 --> 2
+```
 
 ### Modulo
 
+Computes the remainder.
+
+```lua
+5.4 / 2 --> 1.4
+```
+
 ### Addition
 
+Adds its operands.
+
+```lua
+3 + 2 --> 5
+```
+
 ### Subtraction
+
+Subtracts its operands.
+
+```lua
+3 - 2 --> 1
+```
 
 ### Sequence
 
