@@ -1,5 +1,19 @@
 ## Constants 
 
+| Name | Value | Definition |
+| -- | -- | :--: |
+| pi | `3.1415926535898` | ![c1]
+| e | `2.718281828459` | ![c2]
+| phi | `1.6180339887499` | ![c3]
+| tau | `6.2831853071796` | ![c4]
+| inf | `Infinity` | ![c5]
+
+[c1]: https://chart.apis.google.com/chart?cht=tx&chl=\pi=\frac{C}{d}
+[c2]: https://chart.apis.google.com/chart?cht=tx&chl=e=\lim_{n\rightarrow\infty}\left(1%2b\frac{1}{n}\right)^{n}
+[c3]: https://chart.apis.google.com/chart?cht=tx&chl=\varphi=\frac{1%2b\sqrt{5}}{2}
+[c4]: https://chart.apis.google.com/chart?cht=tx&chl=\tau=2\pi
+[c5]: http://chart.apis.google.com/chart?cht=tx&chl=\infty
+
 ## Parameters 
 
 ## Operators 
@@ -149,6 +163,12 @@ Subtracts its operands.
 ```
 
 ### Sequence
+
+Groups its operands together. Only usable inside a grouping operator. Its use case is to allow calling functions with multiple arguments.
+
+```lua
+max(2, 10, 7) --> 10
+```
 
 ## Functions
 
