@@ -16,6 +16,15 @@
 
 ## Parameters 
 
+## Functions
+
+| Name | Parameters | Default | Description |
+| -- | --: | -- | -- |
+| log | n<br>base | <br>`e` | Logarithm of `n` in the given base.
+| pow | x<br>y | | Raises `x` to the power of `y`
+| exp | n | | Raises `e` to the power of `n`
+| sqrt | n | | Takes the square root of `n`
+
 ## Operators 
 
 <table><thead><tr>
@@ -169,6 +178,4 @@ Groups its operands together. Only usable inside a grouping operator. Its use ca
 ```lua
 max(2, 10, 7) --> 10
 ```
-
-## Functions
 
