@@ -16,16 +16,55 @@
 
 ## Parameters 
 
+| Name | Description |
+| -- | -- |
+| seconds | The amount of seconds that have passed since the start of the game. | 
+| minutes | The amount of minutes that have passed since the start of the game. |
+| hours| The amount of hours that have passed since the start of the game. |
+| days | The amount of days that have passed since the start of the game. |
+
 ## Functions
 
 When calling a function with a single argument, the parentheses may be omitted.
 
 | Name | Parameters | Default | Description |
 | -- | --: | -- | -- |
+| min | x<sub>1</sub> … x<sub>n</sub> | | Finds the smallest argument.
+| max | x<sub>1</sub> … x<sub>n</sub> | | Finds the largest argument.
+| sign | n | | Finds the sign of `n`.
+| abs | n | | Finds the absolute value of `n`.
+| floor | n | | Rounds `n` down to a whole number.
+| ceil | n | | Rounds `n` up to a whole number.
 | log | n<br>base | <br>`e` | Logarithm of `n` in the given base.
 | pow | x<br>y | | Raises `x` to the power of `y`
 | exp | n | | Raises `e` to the power of `n`
 | sqrt | n | | Takes the square root of `n`
+| deg | n | | Converts `n` from radians to degrees.
+| rad | n | | Converts `n` from degrees to radians.
+| sin | n | | Finds the sine of `n`.
+| cos | n | | Finds the cosine of `n`.
+| tan | n | | Finds the tangent of `n`.
+| cot | n | | Finds the cotangent of `n`.
+| sec | n | | Finds the secant of `n`.
+| csc | n | | Finds the cosecant of `n`.
+| sinh | n | | Finds the hyperbolic sine of `n`.
+| cosh | n | | Finds the hyperbolic cosine of `n`.
+| tanh | n | | Finds the hyperbolic tangent of `n`.
+| coth | n | | Finds the hyperbolic cotangent of `n`.
+| sech | n | | Finds the hyperbolic secant of `n`.
+| csch | n | | Finds the hyperbolic cosecant of `n`.
+| asin | n | | Finds the arcsine of `n`.
+| acos | n | | Finds the arccosine of `n`.
+| atan | n | | Finds the arctangent of `n`.
+| acot | n | | Finds the arccotangent of `n`.
+| asec | n | | Finds the arcsecant of `n`.
+| acsc | n | | Finds the arccosecant of `n`.
+| asinh | n | | Finds the hyperbolic arcsine of `n`.
+| acosh | n | | Finds the hyperbolic arccosine of `n`.
+| atanh | n | | Finds the hyperbolic arctangent of `n`.
+| acoth | n | | Finds the hyperbolic arccotangent of `n`.
+| asech | n | | Finds the hyperbolic arcsecant of `n`.
+| acsch | n | | Finds the hyperbolic arccosecant of `n`.
 
 ## Operators 
 
