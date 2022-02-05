@@ -215,7 +215,8 @@ Subtracts its operands.
 
 Groups its operands together. Only usable inside a grouping operator. Its use case is to allow calling functions with multiple arguments.
 
+Using it outside of function calls will only cause the first item in the sequence to be returned.
+
 ```lua
 max(2, 10, 7) --> 10
 ```
-
