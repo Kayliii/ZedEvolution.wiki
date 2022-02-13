@@ -79,13 +79,10 @@ When calling a function with a single argument, the parentheses may be omitted.
   <td><a href="#grouping">Grouping</a></td>
   <td>n/a</td>
 </tr><tr>
-  <td align="right" rowspan="2">2</td>
-  <td><code>… %</code></td>
-  <td><a href="#percent">Percent</a></td>
-  <td rowspan="2">left-to-right</td>
-</tr><tr>
+  <td align="right">2</td>
   <td><code>… !</code></td>
   <td><a href="#factorial">Factorial</a></td>
+  <td>left-to-right</td>
 </tr><tr>
   <td align="right" rowspan="3">3</td>
   <td><code>- …</code></td>
@@ -132,14 +129,6 @@ By surrounding an expression in parentheses its contents are always evaluated fi
 ```lua
 4 * (2 - 1) --> 4
 4 * 2 - 1 --> 7
-```
-
-### Percent
-
-Divides by 100.
-
-```lua
-20% --> 0.2
 ```
 
 ### Factorial
@@ -215,7 +204,7 @@ Subtracts its operands.
 
 Groups its operands together. Only usable inside a grouping operator. Its use case is to allow calling functions with multiple arguments.
 
-Using it outside of function calls will only cause the first item in the sequence to be returned.
+Using it outside of function calls will only use the first item in the sequence.
 
 ```lua
 max(2, 10, 7) --> 10
